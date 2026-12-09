@@ -118,7 +118,7 @@ function renderPortfolio(resume) {
   $("#footerName").text(resume.name + " - " + resume.title);
 
   const portfolioItems = resume.projects.filter(function (item) {
-    return item.type === "Portfolio" || item.type === "Company Website" || item.type === "Company Platform";
+    return item.type === "Portfolio" || item.type === "Company Website" || item.type === "Company Platform" || item.type === "On-going Project";
   });
 
   const portfolioHtml = portfolioItems.map(function (item) {
@@ -129,9 +129,11 @@ function renderPortfolio(resume) {
       "Bohol Island Tours": "bohol-island-tours-details.html",
       "BODARE MPC": "bodare-mpc-details.html",
       "Tau Delta Phi": "tau-delta-phi-details.html",
+      "Food Park Portal": "food-park-portal-details.html",
+      "Pickleball Portal": "pickleball-portal-details.html",
       "RealEstateFinder": "real-estate-finder-details.html",
-      "Bohol Oversea Commercial": "bohol-oversea-commercial-details.html",
 
+      "Bohol Oversea Commercial": "bohol-oversea-commercial-details.html",
       "TAPSTEMCO": "tapstemco-details.html",
       "Roxas Water District": "roxas-water-district-details.html",
       "Labason Water District": "labason-water-district-details.html"

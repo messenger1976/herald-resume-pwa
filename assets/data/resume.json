@@ -122,7 +122,18 @@
       "url": "https://www.taudelphians.com/",
       "type": "Portfolio"
     },
-
+    {
+      "name": "Food Park Portal",
+      "description": "Multi-restaurant ordering portal for Bohol — daily menus, pre-orders, cart/checkout, partner signup, and Food Park Admin (businesses, items, store CMS, RBAC).",
+      "url": "https://foodpark.bohollander.com/home.php",
+      "type": "On-going Project"
+    },
+    {
+      "name": "Pickleball Portal",
+      "description": "Find & book pickleball courts in Bohol — venues, slots, memberships, lessons, and Pickleball Admin with PayMongo, court availability, and partner subscriptions.",
+      "url": "https://pickleball.bohollander.com/",
+      "type": "On-going Project"
+    },
     {
       "name": "TAPSTEMCO",
       "description": "Cooperative management dashboard for Talibon Public School Teachers and Employees MPC — members, share capital, savings, loans, aging, collections, and admin workflows.",

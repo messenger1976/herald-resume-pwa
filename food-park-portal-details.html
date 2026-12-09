@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta name="description" content="Food Park Portal case study — multi-restaurant ordering frontend and Food Park Admin backend">
+  <title>Food Park Portal Details | Herald Felisilda</title>
+  <link rel="manifest" href="manifest.json">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="food-park-portal-details">
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top backdrop-blur border-bottom border-slate-800">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="index.html">HFolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="experience.html">Experience</a></li>
+          <li class="nav-item"><a class="nav-link active" href="portfolio.html">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-4 py-md-5">
+    <div class="mb-3">
+      <a href="portfolio.html" class="link-info text-decoration-none small">
+        <i class="fa-solid fa-arrow-left me-1"></i> Back to Portfolio
+      </a>
+    </div>
+
+    <header class="mb-4">
+      <p class="small text-info-emphasis mb-1">On-going Project · Frontend &amp; Backend</p>
+      <h1 class="display-6 fw-bold mb-2">Food Park Portal</h1>
+      <p class="text-muted mb-3">
+        Multi-vendor food ordering portal for local Bohol restaurants — discover partners, browse daily
+        menus and pre-orders, cart &amp; checkout (guest or account), partner signup, and Food Park Admin
+        for businesses, menus, orders, store CMS, and roles.
+      </p>
+      <div class="d-flex flex-wrap gap-2 mb-3">
+        <a class="btn btn-info btn-sm" href="https://foodpark.bohollander.com/home.php" target="_blank" rel="noopener">
+          <i class="fa-solid fa-up-right-from-square me-1"></i> Open Live Site
+        </a>
+        <a class="btn btn-outline-info btn-sm" href="#frontend">Frontend</a>
+        <a class="btn btn-outline-info btn-sm" href="#backend">Backend</a>
+        <a class="btn btn-outline-info btn-sm" href="portfolio.html">Back to Portfolio</a>
+      </div>
+      <div class="d-flex flex-wrap gap-2">
+        <span class="badge rounded-pill text-bg-light text-dark border border-primary-subtle px-3 py-2">Multi-Restaurant Portal</span>
+        <span class="badge rounded-pill text-bg-light text-dark border border-primary-subtle px-3 py-2">Cart &amp; Checkout</span>
+        <span class="badge rounded-pill text-bg-light text-dark border border-primary-subtle px-3 py-2">Daily Menu + Pre-order</span>
+        <span class="badge rounded-pill text-bg-light text-dark border border-primary-subtle px-3 py-2">Partner Onboarding</span>
+        <span class="badge rounded-pill text-bg-light text-dark border border-primary-subtle px-3 py-2">RBAC Admin</span>
+        <span class="badge rounded-pill text-bg-light text-dark border border-primary-subtle px-3 py-2">Store Page CMS</span>
+      </div>
+    </header>
+
+    <section class="glass rounded-4 p-3 p-md-4 mb-4">
+      <h2 class="h4 mb-3">About This Application</h2>
+      <div class="row g-3">
+        <div class="col-12 col-lg-7">
+          <p class="text-muted small mb-3">
+            One-stop shop for local restaurants in Tagbilaran / Bohol. Customers search dishes, visit
+            partner store pages (e.g. Eulie's Food Hauz), order from the daily menu or standing
+            pre-order items, manage a cart, and check out as guest or signed-in user with delivery,
+            pick-up, or dine-in. Restaurant owners apply via Partner Signup; Super Admins activate
+            businesses and manage menus, orders, and staff through Food Park Admin.
+          </p>
+          <ul class="small text-muted mb-0 ps-3">
+            <li>Public: Home, Restaurants, Order Food, Cart, Contact, Partner Signup, Login</li>
+            <li>Ordering: Daily menu by date, pre-order / short-order (up to 60 days), COD checkout</li>
+            <li>Tenancy: Per-restaurant slug URLs (e.g. foodhauz.bohollander.com path style)</li>
+            <li>Admin: Business accounts, food items, menu setup, orders, store CMS, users &amp; roles</li>
+          </ul>
+        </div>
+        <div class="col-12 col-lg-5">
+          <div class="rounded-4 p-3 border border-primary-subtle bg-white">
+            <p class="small text-info-emphasis fw-semibold mb-2">Stack, Tools &amp; Modules</p>
+            <ul class="small text-muted mb-0 ps-3">
+              <li>Portal: PHP multi-vendor food park UI</li>
+              <li>Geo: PH address cascade (province / city / barangay)</li>
+              <li>Maps: Customer address map (Leaflet/OSM)</li>
+              <li>Roles: Super Admin, Business Admin, Business Staff</li>
+              <li>CMS: Store landing (tagline, hours, theme, hero)</li>
+              <li>Ops: Partner review, copy items, sales analytics</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FRONTEND SECTION -->
+    <section id="frontend" class="mb-5">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-2 mb-3">
+        <div>
+          <span class="badge text-bg-primary mb-2">Section 1 of 2</span>
+          <h2 class="h3 mb-1">Frontend Screens</h2>
+          <p class="text-muted small mb-0">Customer &amp; partner portal — click a thumbnail to preview, click main image for full view.</p>
+        </div>
+        <p id="frontendCaption" class="small text-info-emphasis mb-0 fw-semibold"></p>
+      </div>
+
+      <div id="frontendPending" class="glass rounded-4 p-4 mb-3 d-none">
+        <p class="small text-muted mb-0">Frontend screenshots will appear here once added.</p>
+      </div>
+
+      <div id="frontendGallery">
+        <div class="glass rounded-4 p-2 p-md-3 mb-3">
+          <div class="gallery-main-wrap">
+            <img id="frontendMain" class="gallery-main-img" src="" alt="Food Park Portal frontend screenshot">
+          </div>
+        </div>
+
+        <div id="frontendThumbs" class="gallery-thumbs" role="list"></div>
+      </div>
+    </section>
+
+    <!-- BACKEND SECTION -->
+    <section id="backend" class="mb-5">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-2 mb-3">
+        <div>
+          <span class="badge text-bg-primary mb-2">Section 2 of 2</span>
+          <h2 class="h3 mb-1">Backend / Admin Screens</h2>
+          <p class="text-muted small mb-0">Food Park Admin — businesses, menus, store CMS, users &amp; roles, and analytics.</p>
+        </div>
+        <p id="backendCaption" class="small text-info-emphasis mb-0 fw-semibold"></p>
+      </div>
+
+      <div class="glass rounded-4 p-3 p-md-4 mb-3">
+        <h3 class="h5 mb-2">Admin Modules Covered</h3>
+        <div class="d-flex flex-wrap gap-2 mb-3">
+          <span class="badge rounded-pill text-bg-light text-dark border border-primary-subtle px-3 py-2">Admin Sign-In</span>
+          <span class="badge rounded-pill text-bg-light text-dark border border-primary-subtle px-3 py-2">Portal Dashboard</span>
+          <span class="badge rounded-pill text-bg-light text-dark border border-primary-subtle px-3 py-2">Business Accounts</span>
+          <span class="badge rounded-pill text-bg-light text-dark border border-primary-subtle px-3 py-2">Food Items CRUD</span>
+          <span class="badge rounded-pill text-bg-light text-dark border border-primary-subtle px-3 py-2">Store Page CMS</span>
+          <span class="badge rounded-pill text-bg-light text-dark border border-primary-subtle px-3 py-2">Users &amp; Roles</span>
+          <span class="badge rounded-pill text-bg-light text-dark border border-primary-subtle px-3 py-2">Orders &amp; Analytics</span>
+          <span class="badge rounded-pill text-bg-light text-dark border border-primary-subtle px-3 py-2">My Profile</span>
+        </div>
+        <p class="small text-muted mb-0">
+          Built as <strong>Food Park Admin</strong> — Super Admin dashboard for partner applications,
+          restaurant activation, category/food item management with pre-order flags, store landing CMS,
+          RBAC staff accounts, and sales/order analytics with customer address mapping.
+        </p>
+      </div>
+
+      <div id="backendPending" class="glass rounded-4 p-4 mb-3 d-none">
+        <p class="small text-info-emphasis fw-semibold mb-1">Backend screenshots coming next</p>
+        <p class="small text-muted mb-0">
+          Drop admin captures into <code>assets/images/food-park-portal/backend/</code> and list them in
+          <code>js/food-park-portal-gallery.js</code> — the gallery will light up automatically.
+        </p>
+      </div>
+
+      <div id="backendGallery" class="d-none">
+        <div class="glass rounded-4 p-2 p-md-3 mb-3">
+          <div class="gallery-main-wrap">
+            <img id="backendMain" class="gallery-main-img" src="" alt="Food Park Portal backend screenshot">
+          </div>
+        </div>
+
+        <div id="backendThumbs" class="gallery-thumbs" role="list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 border-top border-slate-800">
+    <div class="container text-slate-400 text-sm">
+      <span id="footerName"></span>
+    </div>
+  </footer>
+
+  <div id="galleryLightbox" class="gallery-lightbox d-none" aria-hidden="true">
+    <button type="button" class="gallery-lightbox-close" id="lightboxClose" aria-label="Close full view">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <img id="lightboxImage" src="" alt="Full size screenshot">
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/food-park-portal-gallery.js"></script>
+</body>
+</html>
