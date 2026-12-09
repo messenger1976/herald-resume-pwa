@@ -128,6 +128,7 @@ function renderPortfolio(resume) {
       "Lakambini 2026": "lakambini-details.html",
       "Bohol Island Tours": "bohol-island-tours-details.html",
       "RealEstateFinder": "real-estate-finder-details.html",
+      "Bohol Oversea Commercial": "bohol-oversea-commercial-details.html",
       "TAPSTEMCO": "tapstemco-details.html",
       "Roxas Water District": "roxas-water-district-details.html",
       "Labason Water District": "labason-water-district-details.html"

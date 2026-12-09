@@ -704,7 +704,7 @@ function bootPage(resume) {
   if (page === "portfolio") {
     renderPortfolio(resume);
   }
-  if (page === "pension-details" || page === "lakambini-details" || page === "bohol-tours-details" || page === "real-estate-finder-details" || page === "unifiedar-details" || page === "tapstemco-details" || page === "roxas-details" || page === "labason-details") {
+  if (page === "pension-details" || page === "lakambini-details" || page === "bohol-tours-details" || page === "real-estate-finder-details" || page === "bohol-oversea-commercial-details" || page === "unifiedar-details" || page === "tapstemco-details" || page === "roxas-details" || page === "labason-details") {
     $("#footerName").text(resume.name + " - " + resume.title);
   }
   if (page === "contact") {

@@ -1,4 +1,4 @@
-const CACHE_NAME = "hfolio-cache-v30";
+const CACHE_NAME = "hfolio-cache-v31";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -9,6 +9,7 @@ const CORE_ASSETS = [
   "./lakambini-details.html",
   "./bohol-island-tours-details.html",
   "./real-estate-finder-details.html",
+  "./bohol-oversea-commercial-details.html",
   "./unifiedar-details.html",
   "./tapstemco-details.html",
   "./roxas-water-district-details.html",
@@ -23,6 +24,7 @@ const CORE_ASSETS = [
   "./js/lakambini-gallery.js",
   "./js/bohol-tours-gallery.js",
   "./js/real-estate-finder-gallery.js",
+  "./js/bohol-oversea-commercial-gallery.js",
   "./js/unifiedar-gallery.js",
   "./js/tapstemco-gallery.js",
   "./js/roxas-gallery.js",
