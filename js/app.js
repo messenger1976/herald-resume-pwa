@@ -1,11 +1,71 @@
 function registerServiceWorker() {
-  if ("serviceWorker" in navigator) {
-    window.addEventListener("load", function () {
-      navigator.serviceWorker.register("service-worker.js").catch(function (error) {
+  if (!("serviceWorker" in navigator)) {
+    return;
+  }
+
+  var refreshing = false;
+
+  function askWaitingWorkerToActivate(registration) {
+    if (registration.waiting) {
+      registration.waiting.postMessage({ type: "SKIP_WAITING" });
+    }
+  }
+
+  function checkForUpdates(registration) {
+    registration.update().catch(function () {
+      // Ignore offline / transient update errors.
+    });
+    askWaitingWorkerToActivate(registration);
+  }
+
+  // When a new service worker takes control, reload once so pages/JSON refresh.
+  navigator.serviceWorker.addEventListener("controllerchange", function () {
+    if (refreshing) {
+      return;
+    }
+    refreshing = true;
+    window.location.reload();
+  });
+
+  window.addEventListener("load", function () {
+    navigator.serviceWorker
+      .register("service-worker.js", { updateViaCache: "none" })
+      .then(function (registration) {
+        checkForUpdates(registration);
+
+        // A waiting worker means a newer build is ready — activate it now.
+        if (registration.waiting) {
+          askWaitingWorkerToActivate(registration);
+        }
+
+        registration.addEventListener("updatefound", function () {
+          var installing = registration.installing;
+          if (!installing) {
+            return;
+          }
+          installing.addEventListener("statechange", function () {
+            if (installing.state === "installed" && navigator.serviceWorker.controller) {
+              askWaitingWorkerToActivate(registration);
+            }
+          });
+        });
+
+        // Re-check when the tab becomes visible again (common after a deploy).
+        document.addEventListener("visibilitychange", function () {
+          if (document.visibilityState === "visible") {
+            checkForUpdates(registration);
+          }
+        });
+
+        // Periodic check while the tab stays open.
+        window.setInterval(function () {
+          checkForUpdates(registration);
+        }, 5 * 60 * 1000);
+      })
+      .catch(function (error) {
         console.error("Service worker registration failed:", error);
       });
-    });
-  }
+  });
 }
 
 /**
@@ -657,7 +717,8 @@ $(function () {
   $.ajax({
     url: "assets/data/resume.json",
     method: "GET",
-    dataType: "json"
+    dataType: "json",
+    cache: false
   }).done(function (resume) {
     bootPage(resume);
   }).fail(function () {
