@@ -117,6 +117,13 @@
       "type": "Portfolio"
     },
     {
+      "name": "Tau Delta Phi",
+      "description": "Tau Delta Phi Fraternity & Sorority site — chapters, officers, news, members, and TDP Admin with QR IDs, RBAC, messaging, and backups.",
+      "url": "https://www.taudelphians.com/",
+      "type": "Portfolio"
+    },
+
+    {
       "name": "TAPSTEMCO",
       "description": "Cooperative management dashboard for Talibon Public School Teachers and Employees MPC — members, share capital, savings, loans, aging, collections, and admin workflows.",
       "url": "https://tapstemco.com",
