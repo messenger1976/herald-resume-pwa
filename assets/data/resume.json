@@ -11,7 +11,7 @@
     { "label": "Years of Experience", "value": "20+" },
     { "label": "Branch Integrations", "value": "250+" },
     { "label": "Core Domains", "value": "AI Tools, CI/CD, Project Delivery" },
-    { "label": "Current Role", "value": "UnifiedAR Senior Software Engineer" }
+    { "label": "Current Role", "value": "Bohollander IT Solution — Founder/Owner" }
   ],
   "coreSkills": [
     "AI-Assisted Development (Cursor AI)",
@@ -36,26 +36,12 @@
   },
   "experience": [
     {
-      "company": "UnifiedAR",
-      "role": "Senior Software Engineer",
-      "period": "June 2022 - Present",
-      "location": "Remote / Philippines",
-      "highlights": [
-        "Lead end-to-end software development for platform architecture, APIs, and integrations.",
-        "Use Cursor AI and AI-assisted workflows to accelerate development quality and delivery speed.",
-        "Contribute to UI/UX design and implementation for better usability.",
-        "Manage production and staging environments with security and high availability.",
-        "Support CI/CD pipelines, Git branching strategy, and client technical solutions.",
-        "Integrate PayMongo payment services into web applications, including secure checkout and payment-status workflows.",
-        "Manage sprint-level planning, technical priorities, and stakeholder-driven feature delivery."
-      ]
-    },
-    {
       "company": "Bohollander IT Solution",
-      "role": "Web Application Developer",
+      "role": "Founder/Owner",
       "period": "February 2003 - Present",
       "location": "Bohol, Philippines",
       "highlights": [
+        "Own and operate Bohollander IT Solution — custom software, web apps, hosting, and technical services.",
         "Build enterprise and web applications across Microsoft and open-source stacks.",
         "Develop dynamic frontend interfaces with AngularJS, ExtJS, Bootstrap, JavaScript, jQuery, and AJAX.",
         "Design and integrate RESTful APIs and JSON services.",
@@ -63,6 +49,22 @@
         "Lead project execution from requirements planning to deployment and post-release support."
       ]
     },
+    {
+      "company": "UnifiedAR",
+      "role": "Senior Software Engineer",
+      "period": "June 2022 - September 2026",
+      "location": "Remote / Philippines",
+      "highlights": [
+        "Led end-to-end software development for platform architecture, APIs, and integrations.",
+        "Used Cursor AI and AI-assisted workflows to accelerate development quality and delivery speed.",
+        "Contributed to UI/UX design and implementation for better usability.",
+        "Managed production and staging environments with security and high availability.",
+        "Supported CI/CD pipelines, Git branching strategy, and client technical solutions.",
+        "Integrated PayMongo payment services into web applications, including secure checkout and payment-status workflows.",
+        "Managed sprint-level planning, technical priorities, and stakeholder-driven feature delivery."
+      ]
+    },
+
     {
       "company": "DU EK SAM, INC.",
       "role": "System Software Manager",

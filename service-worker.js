@@ -1,4 +1,4 @@
-const CACHE_NAME = "hfolio-cache-v35";
+const CACHE_NAME = "hfolio-cache-v36";
 const CORE_ASSETS = [
   "./",
   "./index.html",
