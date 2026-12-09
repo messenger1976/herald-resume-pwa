@@ -127,6 +127,7 @@ function renderPortfolio(resume) {
       "Pension House App": "pension-house-details.html",
       "Lakambini 2026": "lakambini-details.html",
       "Bohol Island Tours": "bohol-island-tours-details.html",
+      "BODARE MPC": "bodare-mpc-details.html",
       "RealEstateFinder": "real-estate-finder-details.html",
       "Bohol Oversea Commercial": "bohol-oversea-commercial-details.html",
       "TAPSTEMCO": "tapstemco-details.html",
