@@ -127,6 +127,7 @@ function renderPortfolio(resume) {
       "Pension House App": "pension-house-details.html",
       "Lakambini 2026": "lakambini-details.html",
       "Bohol Island Tours": "bohol-island-tours-details.html",
+      "RealEstateFinder": "real-estate-finder-details.html",
       "TAPSTEMCO": "tapstemco-details.html",
       "Roxas Water District": "roxas-water-district-details.html",
       "Labason Water District": "labason-water-district-details.html"

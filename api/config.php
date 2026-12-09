@@ -23,7 +23,7 @@ return array(
 		'smtp_host' => 'mail.supremecluster.com',
 		'smtp_port' => 465,
 		'smtp_user' => 'heraldfelisilda@bohollander.com',
-		'smtp_pass' => 'M3ss3ng3r1976@49', // set this in api/config.local.php, never here
+		'smtp_pass' => '', // set this in api/config.local.php, never here
 		'smtp_crypto' => 'ssl',
 		'smtp_timeout' => 30,
 		'from_email' => 'heraldfelisilda@bohollander.com',

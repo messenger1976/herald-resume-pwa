@@ -141,6 +141,12 @@
       "type": "Portfolio"
     },
     {
+      "name": "RealEstateFinder",
+      "description": "Property marketplace for homes, lots, condos, and commercial spaces — sale, rent, lease, auction, agent directory, and advanced search.",
+      "url": "https://realestatefinder.bohollander.com/",
+      "type": "Portfolio"
+    },
+    {
       "name": "Pension House App",
       "description": "Hospitality-focused portfolio web platform.",
       "url": "https://pensionhouse.bodarempc.com",
